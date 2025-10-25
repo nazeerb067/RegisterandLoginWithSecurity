@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+</head>
+<body>
+<h2>Welcome, <span th:text="${user.fullName}"></span>!</h2>
+<p>Your role: <span th:text="${user.role}"></span></p>
+<a th:href="@{/logout}">Logout</a>
+</body>
+</html>
